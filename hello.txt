@@ -1,3 +1,5 @@
 ﻿git 测试
 hello world
 1+1=2
+水果——苹果加香蕉
+bad apple
